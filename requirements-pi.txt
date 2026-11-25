@@ -1,0 +1,4 @@
+# Raspberry Pi only - install ON the Pi, and only when real hardware is configured:
+#   pip install -r requirements.txt -r requirements-pi.txt
+# Never needed for development, tests or mock mode (GPIO is imported lazily, in real mode only).
+RPi.GPIO>=0.7.1

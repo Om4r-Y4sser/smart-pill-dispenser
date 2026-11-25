@@ -1,0 +1,44 @@
+{
+  "_README": [
+    "TEMPLATE ONLY - real mode refuses to run with this file as-is (null values are invalid).",
+    "Copy to e.g. hardware_config.json, fill every null from your VERIFIED wiring, then set SPD_HARDWARE_MODE=real and SPD_HARDWARE_CONFIG=<path>.",
+    "No GPIO pin, Raspberry Pi pin mapping, step delay or calibration result is assumed anywhere in the software.",
+    "pins = [IN1, IN2, IN3, IN4] of that slot's own ULN2003 board, in board order. No pin may be used twice anywhere.",
+    "steps_per_revolution: 2048 (full) / 4096 (half) are only NOMINAL starting values. Measure each motor under load, then store the result and set calibrated=true.",
+    "direction is the order in which the coil sequence is applied; which way the shaft turns depends on wiring and mounting - verify it.",
+    "step_delay_s is the time between phase changes; start slow and tune on the real mechanism.",
+    "pill_sensor is optional. The current hardware design has none; leave it null so results are reported as UNVERIFIED."
+  ],
+  "enabled": false,
+  "pin_numbering": null,
+  "motors": {
+    "1": {
+      "pins": [null, null, null, null],
+      "mode": "half",
+      "steps_per_revolution": 4096,
+      "step_delay_s": null,
+      "direction": "forward",
+      "calibrated": false,
+      "pill_sensor": null
+    },
+    "2": {
+      "pins": [null, null, null, null],
+      "mode": "half",
+      "steps_per_revolution": 4096,
+      "step_delay_s": null,
+      "direction": "forward",
+      "calibrated": false,
+      "pill_sensor": null
+    },
+    "3": {
+      "pins": [null, null, null, null],
+      "mode": "half",
+      "steps_per_revolution": 4096,
+      "step_delay_s": null,
+      "direction": "forward",
+      "calibrated": false,
+      "pill_sensor": null
+    }
+  },
+  "alerts": null
+}

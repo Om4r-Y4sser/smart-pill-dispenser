@@ -1,0 +1,85 @@
+{
+  "medications": [
+    {
+      "id": "f01eadcc-9160-4f19-a088-a201b725df77",
+      "name": "Omega 3",
+      "description": "Daily Omega 3 supplement",
+      "slot": 2,
+      "quantity_per_dose": 1,
+      "active": false,
+      "created_at": "2026-11-25T15:21:09+02:00",
+      "archived": true
+    },
+    {
+      "id": "3bb1d0c8-36cc-41d4-988b-41e063e6361e",
+      "name": "panadol",
+      "description": "test",
+      "slot": 2,
+      "quantity_per_dose": 2,
+      "active": false,
+      "created_at": "2026-11-25T18:30:44+02:00",
+      "archived": true
+    },
+    {
+      "id": "c20c7744-c0ba-4118-af11-5d37d946991e",
+      "name": "monster",
+      "description": "monster lazez",
+      "slot": 1,
+      "quantity_per_dose": 2,
+      "active": false,
+      "created_at": "2026-11-25T19:45:34+02:00",
+      "archived": true
+    }
+  ],
+  "schedules": [
+    {
+      "id": "d71e0cb2-15af-4826-a5cf-85d5a9238774",
+      "medication_id": "3bb1d0c8-36cc-41d4-988b-41e063e6361e",
+      "time": "08:00",
+      "days": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-25",
+      "enabled": false
+    },
+    {
+      "id": "9d9b259b-2430-42c1-b313-0bb1f8f56c92",
+      "medication_id": "c20c7744-c0ba-4118-af11-5d37d946991e",
+      "time": "08:00",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-25",
+      "enabled": false
+    }
+  ],
+  "dose_logs": [
+    {
+      "id": "8d561866-2931-4b3b-a63f-9ad01c26f8c8",
+      "schedule_id": "ace75400-e010-4512-822d-d33d398e49a0",
+      "medication_id": "f01eadcc-9160-4f19-a088-a201b725df77",
+      "scheduled_at": "2026-11-25T08:00:00+02:00",
+      "dispensed_at": "2026-11-25T17:06:05.309315+02:00",
+      "taken_at": null,
+      "status": "dispensed",
+      "message": "Dispensing cycle completed (4096 commanded steps on slot 1). Pill release was NOT verified: no pill sensor is installed and the motor is open-loop, so only the commanded rotation is known."
+    }
+  ],
+  "device": {
+    "status": "idle",
+    "current_slot": 1,
+    "last_operation": "Cycle completed for Omega 3 on slot 1 at 2026-11-25T17:06:05.309315+02:00"
+  }
+}
